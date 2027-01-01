@@ -1,0 +1,5 @@
+filter,revenue,count,average,manual_revenue,manual_count,manual_average,status
+North only,11320.0,16,707.5,11320.0,16,707.5,PASS
+South + Electronics,8680.0,8,1085.0,8680.0,8,1085.0,PASS
+All sales,35400.0,48,737.5,35400.0,48,737.5,PASS
+Empty selection,0.0,0,,0.0,0,,PASS

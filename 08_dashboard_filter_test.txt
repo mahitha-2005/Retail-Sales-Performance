@@ -1,0 +1,4 @@
+PASS: All regions — all three cards and both chart images update.
+PASS: North — all three cards and both chart images update.
+PASS: South — all three cards and both chart images update.
+PASS: West — all three cards and both chart images update.

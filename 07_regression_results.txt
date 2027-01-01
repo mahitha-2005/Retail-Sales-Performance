@@ -1,0 +1,9 @@
+Independent synthetic regression (seed 42)
+Rows: 120; training: 96 (80%); test: 24 (20%)
+Features: ad_spend_inr, store_visits, discount_pct
+Target: daily_revenue_inr
+Linear regression test MAE: INR 286.08
+Training-mean baseline test MAE: INR 1,493.33
+MAE reduction: 80.84%
+Both evaluated on the same held-out test set; lower MAE is better.
+Fictional demonstration only; no causal claim or real-world forecast accuracy.

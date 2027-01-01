@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail sales performance</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f5;color:#153040;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:34px 24px}header{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:25px;flex-wrap:wrap}
+h1{font-size:clamp(27px,4vw,39px);margin:0;line-height:1.15;letter-spacing:-1px}p{margin:6px 0;color:#526579}
+label{font-size:13px;font-weight:650;display:block;margin-bottom:5px}select{font:inherit;padding:11px 32px 11px 12px;border:1px solid #a5bfc6;border-radius:8px;background:#fff;color:#153040}
+.kpis,.charts{display:grid;gap:16px}.kpis{grid-template-columns:repeat(3,1fr);margin-bottom:16px}.charts{grid-template-columns:1fr 1fr}
+.panel{background:#fff;border:1px solid #dce5e9;border-radius:14px;padding:22px;box-shadow:0 3px 12px #15304008;min-width:0}
+.metric{font-size:clamp(24px,3.3vw,36px);font-weight:720;color:#166d78;letter-spacing:-.8px;display:block;margin-top:10px}
+h2{font-size:18px;margin:0}img{display:block;width:100%;height:auto;margin-top:12px}
+footer{font-size:13px;color:#526579;margin-top:15px}
+@media(max-width:720px){main{padding:20px 14px}.kpis,.charts{grid-template-columns:1fr}.panel{padding:16px}}
+</style>
+</head>
+<body><main>
+<header><div><h1>Retail sales performance</h1><p>Synthetic observed sales · __PERIOD__ · INR</p></div>
+<div><label for="region">Region</label><select id="region"><option>All regions</option><option>North</option><option>South</option><option>West</option></select></div></header>
+<section class="kpis" aria-live="polite">
+<div class="panel">Total revenue <span class="metric" id="revenue"></span></div>
+<div class="panel">Number of sales <span class="metric" id="count"></span></div>
+<div class="panel">Average sale value <span class="metric" id="average"></span></div>
+</section>
+<section class="charts">
+<div class="panel"><h2>Revenue by product category</h2><img id="category" alt="Observed revenue by category"></div>
+<div class="panel"><h2>Monthly revenue trend</h2><img id="trend" alt="Observed monthly revenue trend"></div>
+</section>
+<footer>Local Python report (Power BI alternative). One row represents one single-unit sale. No model predictions are displayed.</footer>
+</main><script>
+const views=__DATA__;
+const select=document.getElementById("region");
+const money=new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:2});
+function update(){
+ const v=views[select.value];
+ document.getElementById("revenue").textContent=money.format(v.revenue);
+ document.getElementById("count").textContent=v.count;
+ document.getElementById("average").textContent=v.average===null?"Not available":money.format(v.average);
+ for(const name of ["category","trend"]) document.getElementById(name).src=v[name];
+}
+select.addEventListener("change",update);update();
+</script></body></html>

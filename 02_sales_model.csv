@@ -1,0 +1,49 @@
+sale_id,product_id,date,region,price,product_name,category
+S001,P01,2026-01-03,North,820,Wireless Mouse,Electronics
+S002,P02,2026-01-05,North,1230,USB Keyboard,Electronics
+S003,P03,2026-01-07,North,160,Notebook,Stationery
+S004,P04,2026-01-09,North,500,Desk Organizer,Stationery
+S005,P01,2026-01-08,South,850,Wireless Mouse,Electronics
+S006,P02,2026-01-10,South,1260,USB Keyboard,Electronics
+S007,P03,2026-01-12,South,190,Notebook,Stationery
+S008,P04,2026-01-14,South,530,Desk Organizer,Stationery
+S009,P01,2026-01-13,West,880,Wireless Mouse,Electronics
+S010,P02,2026-01-15,West,1290,USB Keyboard,Electronics
+S011,P03,2026-01-17,West,220,Notebook,Stationery
+S012,P04,2026-01-19,West,560,Desk Organizer,Stationery
+S013,P01,2026-02-03,North,840,Wireless Mouse,Electronics
+S014,P02,2026-02-05,North,1250,USB Keyboard,Electronics
+S015,P03,2026-02-07,North,180,Notebook,Stationery
+S016,P04,2026-02-09,North,520,Desk Organizer,Stationery
+S017,P01,2026-02-08,South,870,Wireless Mouse,Electronics
+S018,P02,2026-02-10,South,1280,USB Keyboard,Electronics
+S019,P03,2026-02-12,South,210,Notebook,Stationery
+S020,P04,2026-02-14,South,550,Desk Organizer,Stationery
+S021,P01,2026-02-13,West,900,Wireless Mouse,Electronics
+S022,P02,2026-02-15,West,1310,USB Keyboard,Electronics
+S023,P03,2026-02-17,West,240,Notebook,Stationery
+S024,P04,2026-02-19,West,580,Desk Organizer,Stationery
+S025,P01,2026-03-03,North,860,Wireless Mouse,Electronics
+S026,P02,2026-03-05,North,1270,USB Keyboard,Electronics
+S027,P03,2026-03-07,North,200,Notebook,Stationery
+S028,P04,2026-03-09,North,540,Desk Organizer,Stationery
+S029,P01,2026-03-08,South,890,Wireless Mouse,Electronics
+S030,P02,2026-03-10,South,1300,USB Keyboard,Electronics
+S031,P03,2026-03-12,South,230,Notebook,Stationery
+S032,P04,2026-03-14,South,570,Desk Organizer,Stationery
+S033,P01,2026-03-13,West,920,Wireless Mouse,Electronics
+S034,P02,2026-03-15,West,1330,USB Keyboard,Electronics
+S035,P03,2026-03-17,West,260,Notebook,Stationery
+S036,P04,2026-03-19,West,600,Desk Organizer,Stationery
+S037,P01,2026-04-03,North,880,Wireless Mouse,Electronics
+S038,P02,2026-04-05,North,1290,USB Keyboard,Electronics
+S039,P03,2026-04-07,North,220,Notebook,Stationery
+S040,P04,2026-04-09,North,560,Desk Organizer,Stationery
+S041,P01,2026-04-08,South,910,Wireless Mouse,Electronics
+S042,P02,2026-04-10,South,1320,USB Keyboard,Electronics
+S043,P03,2026-04-12,South,250,Notebook,Stationery
+S044,P04,2026-04-14,South,590,Desk Organizer,Stationery
+S045,P01,2026-04-13,West,940,Wireless Mouse,Electronics
+S046,P02,2026-04-15,West,1350,USB Keyboard,Electronics
+S047,P03,2026-04-17,West,280,Notebook,Stationery
+S048,P04,2026-04-19,West,620,Desk Organizer,Stationery

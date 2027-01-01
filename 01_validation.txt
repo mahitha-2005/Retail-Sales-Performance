@@ -1,0 +1,4 @@
+PASS: 48 sales; 4 unique product keys; positive numeric price; valid dates and foreign keys.
+Grain: one row per single-unit sale, identified by sale_id.
+Period: 2026-01-03 to 2026-04-19.
+Revenue definition: sum of sale price in INR (one unit per sale).
